@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxury Beauty Studio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero">
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+        <h1>Luxury Beauty Studio</h1>
+        <p>Красота, стил и самочувствие на едно място</p>
+
+        <a href="#booking" class="hero-btn">
+            Запази час
+        </a>
+    </div>
+</header>
+
+<section class="services">
+
+    <div class="service-card">
+        <div class="icon">👁️</div>
+        <h2>Мигли</h2>
+
+        <ul>
+            <li>Класически мигли - 35 €</li>
+            <li>2D/3D Обем - 45 €</li>
+            <li>Mega Volume - 55 €</li>
+            <li>Поддръжка - 25 €</li>
+        </ul>
+    </div>
+
+    <div class="service-card">
+        <div class="icon">💅</div>
+        <h2>Маникюр</h2>
+
+        <ul>
+            <li>Гел лак - 25 €</li>
+            <li>Изграждане - 40 €</li>
+            <li>Френски - 30 €</li>
+            <li>Декорации - от 3 €</li>
+        </ul>
+    </div>
+
+    <div class="service-card">
+        <div class="icon">💄</div>
+        <h2>Грим</h2>
+
+        <ul>
+            <li>Дневен - 30 €</li>
+            <li>Вечерен - 45 €</li>
+            <li>Абитуриентски - 60 €</li>
+            <li>С мигли - 70 €</li>
+        </ul>
+    </div>
+
+    <div class="service-card">
+        <div class="icon">✨</div>
+        <h2>Вежди</h2>
+
+        <ul>
+            <li>Оформяне - 10 €</li>
+            <li>Боядисване - 12 €</li>
+            <li>Ламиниране - 30 €</li>
+            <li>Пълен пакет - 38 €</li>
+        </ul>
+    </div>
+
+</section>
+
+<section class="booking" id="booking">
+
+    <h2>Запази своя час</h2>
+
+    <form id="bookingForm">
+
+        <input
+            type="text"
+            id="clientName"
+            placeholder="Вашето име"
+            required
+        >
+
+        <input
+            type="text"
+            id="phone"
+            placeholder="Телефон"
+            required
+        >
+
+        <select id="service">
+
+            <option value="Мигли">👁️ Мигли</option>
+
+            <option value="Маникюр">💅 Маникюр</option>
+
+            <option value="Грим">💄 Грим</option>
+
+            <option value="Вежди">✨ Вежди</option>
+
+        </select>
+
+        <input
+            type="date"
+            id="date"
+            required
+        >
+
+        <select id="time"></select>
+
+        <button type="submit">
+            ✨ Запази час
+        </button>
+
+    </form>
+
+</section>
+
+<section class="appointments">
+
+    <h2>Записани часове</h2>
+
+    <div id="appointments"></div>
+
+</section>
+
+<script src="app.js"></script>
+
+</body>
+</html>
